@@ -1,1 +1,341 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gideon | Software Engineer</title>
+
+<meta name="description" content="Gideon - Software engineering, AI, automation, bots and software development.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #202b40;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #65a5ff;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 510px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 10%;
+}
+
+.tag {
+    color: #65a5ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+h1 span {
+    color: #65a5ff;
+}
+
+.hero p {
+    max-width: 580px;
+    color: #aab6ca;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background: #347cf6;
+    color: white;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 7px;
+    margin-top: 25px;
+    font-weight: bold;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1d5fd1;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #aab6ca;
+    max-width: 650px;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #111c30;
+    border: 1px solid #263550;
+    border-radius: 12px;
+    padding: 23px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #65a5ff;
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    color: #79adff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aab6ca;
+    font-size: 14px;
+}
+
+.contact {
+    text-align: center;
+    background: #101a2c;
+}
+
+.contact .description {
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8492a9;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 9px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">GIDEON.</div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </div>
+</nav>
+
+<!-- HOMEPAGE -->
+<header class="hero">
+
+    <div class="tag">
+        TECHNOLOGY • INNOVATION • DEVELOPMENT
+    </div>
+
+    <h1>
+        Hello, I'm Gideon.<br>
+        I build <span>intelligent solutions.</span>
+    </h1>
+
+    <p>
+        Software engineering enthusiast focused on
+        Artificial Intelligence, Automation, Bots
+        and building software that solves real-world problems.
+    </p>
+
+    <a class="btn" href="https://wa.me/254724626084?text=Hello%20Gideon!%20I%20visited%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20project%20with%20you."
+       target="_blank" rel="noopener noreferrer">
+
+       Let's Talk on WhatsApp →
+
+    </a>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p class="description">
+        I'm Gideon, an aspiring software engineer
+        passionate about technology and innovation.
+
+        My interests include developing intelligent
+        applications, automating repetitive tasks,
+        building bots and exploring the possibilities
+        of Artificial Intelligence.
+
+        My goal is to turn ideas into practical
+        technology products.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2 class="section-title">Areas of Interest</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Exploring intelligent systems and AI-powered applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>Automation</h3>
+            <p>Building systems that reduce repetitive manual work.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bots & Agents</h3>
+            <p>Exploring chatbots, virtual assistants and AI agents.</p>
+        </div>
+
+        <div class="card">
+            <h3>Software Development</h3>
+            <p>Learning to design and build useful software applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Creating modern websites and interactive web applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Developing programming skills and solving problems with code.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <p class="description">
+        A growing collection of experiments,
+        prototypes and software projects.
+    </p>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Banking Management System</h3>
+            <p>A C++ learning project for managing accounts and transactions.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI & Automation</h3>
+            <p>Future projects exploring intelligent automation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>This website: my personal technology portfolio.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+
+    <h2 class="section-title">Have an idea?</h2>
+
+    <p class="description">
+        Let's discuss technology, software,
+        automation or your next project.
+    </p>
+
+    <a class="btn"
+       href="https://wa.me/254724626084?text=Hello%20Gideon!%20I%20visited%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20project%20with%20you."
+       target="_blank" rel="noopener noreferrer">
+
+       Contact Gideon on WhatsApp
+
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Gideon. All rights reserved.
+    <br>
+    Building ideas into reality.
+</footer>
+
+</body>
+</html>
